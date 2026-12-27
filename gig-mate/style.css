@@ -33,4 +33,4 @@ ul{margin:0;padding-left:20px}li{margin-bottom:8px}
 .btn:hover{background:#3a3a41}
 footer.w{display:flex;flex-wrap:wrap;gap:8px 24px;padding-top:24px;padding-bottom:48px;font-size:15px;color:#55555e}
 footer p{flex-basis:100%;max-width:none;margin:0 0 4px}
-@media(max-width:800px){.hero,.two,.pair,.end{grid-template-columns:1fr;gap:44px;padding-top:56px;padding-bottom:56px}.hero{padding-top:12px}.pair{gap:64px}.ticket{padding:16px 4px}.ticket div{padding:0 10px}dt{font-size:13px}dd{font-size:15px}footer.w{gap:14px 24px;padding-bottom:calc(88px + env(safe-area-inset-bottom,0px))}}
+@media(max-width:800px){.hero,.two,.pair,.end{grid-template-columns:1fr;gap:44px;padding-top:56px;padding-bottom:56px}.hero{padding-top:12px}.pair{gap:64px}.ticket{padding:16px 4px}.ticket div{padding:0 10px}dt{font-size:13px}dd{font-size:15px}footer.w{gap:14px 24px;padding-bottom:calc(72px + env(safe-area-inset-bottom,0px))}}
