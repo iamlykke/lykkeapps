@@ -32,19 +32,22 @@ th, td { border-bottom: 1px solid #ddd; padding: 8px 12px 8px 0; text-align: lef
 <p><strong>What you add</strong></p>
 <ul>
 <li>Flights you follow or share: number, date, whether it's yours or someone else's, and the label you type, such as a name.</li>
+<li>The time zone set on your phone, to show times by your clock.</li>
 <li>Recent flights, your language, and the flights you turned notifications off for.</li>
 <li>If you support the project with Telegram Stars: the payment number, the amount, the date and your Telegram ID. We never see your card.</li>
-<li>If you write to support in the bot: your message goes to our Telegram chat, so that we can answer.</li>
+<li>If you write to support in the bot: your message goes to our Telegram chat with your Telegram name, @username and ID, so that we can answer.</li>
 </ul>
 <p><strong>Technical data</strong></p>
 <ul>
 <li>If you allow notifications in the app: a push token, which is an identifier of the app on your phone.</li>
-<li>When you first and last used FlightPal, and how you found it: for example, from a shared card or a link.</li>
+<li>When you first and last used FlightPal, when you first opened the app and first shared a card, and how you found it. If it was someone's card, we also keep whose card it was.</li>
+<li>If you use a card or type a flight number for the bot in any chat: your Telegram ID, even if you never opened the bot itself.</li>
+<li>Server logs: addresses of requests with flight numbers, dates and card numbers, and errors.</li>
 <li>Your IP address is kept in the server's memory for up to a day to limit abuse. We don't write it to our database.</li>
 </ul>
 <p><strong>We don't collect</strong> your location, contacts or browsing. FlightPal has no ads and no tracking across other apps.</p>
 <h2>Your boarding pass stays on your phone</h2>
-<p>When you scan a boarding pass or pick a photo or PDF, it is read on your phone. The code, name, seat and booking reference are stored only there. They aren't sent to our server, shared with a flight card or included in Android backup. We receive only the flight number and date, as when you type them yourself. After the flight lands, the app erases the code. Without landing data, it does so 24 hours after the arrival time.</p>
+<p>When you scan a boarding pass or pick a photo or PDF, it is read on your phone. The code, name, seat and booking reference are stored only there. They aren't sent to our server, shared with a flight card or included in Android backup. We receive only the flight number and date, as when you type them yourself. After the flight lands, the app erases the code the next time you open it. Without landing data, it does so 24 hours after the arrival time.</p>
 <p>The reading is done by a scanner from Google Play services. According to Google, images and code contents aren't sent to it, but it receives information about the device, the app and how the scanner performs.</p>
 <h2>Who sees what</h2>
 <ul>
@@ -68,11 +71,12 @@ th, td { border-bottom: 1px solid #ddd; padding: 8px 12px 8px 0; text-align: lef
 <li><strong>AeroDataBox</strong>, through API.Market, provides flight data. It gets the flight number and date, never who asked.</li>
 <li><strong>Google</strong> (Firebase Cloud Messaging) delivers notifications in the app: the push token and the text, which can include your label.</li>
 <li><strong>Telegram</strong> delivers the bot's messages, cards and notifications, and handles payments in Stars.</li>
+<li><strong>Anthropic</strong>: we use its assistant, Claude, to read server logs and find errors.</li>
 <li><strong>Authorities</strong>, when the law requires it.</li>
 </ul>
 <p>These companies handle data under their own privacy policies.</p>
 <h2>How long we keep it</h2>
-<p>Past flights leave your list a year after the flight, the next time you open it. Everything else is kept until you delete it. Server logs and backups are kept for up to 30 days.</p>
+<p>Past flights leave your list a year after the flight, the next time you open it. When you remove a flight from the list, its card and label stay on our server so that a card you shared keeps working. They and everything else are kept until you delete your data. Server logs and backups are kept for up to 30 days.</p>
 <h2>Deleting your data</h2>
 <p>In the app: Settings → Delete my data. Other ways are on <a href="../delete-data/">Delete your data</a>.</p>
 <h2>Your rights</h2>
@@ -82,7 +86,7 @@ th, td { border-bottom: 1px solid #ddd; padding: 8px 12px 8px 0; text-align: lef
 <h2>Age</h2>
 <p>FlightPal isn't meant for children under 13.</p>
 <h2>Changes</h2>
-<p>If we change something important, we'll tell you in the app or the bot before it takes effect.</p>
+<p>If we change something, we'll update this page and the date at the top.</p>
 </main>
 </body>
 </html>
