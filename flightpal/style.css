@@ -10,7 +10,7 @@ h2{font-size:28px;line-height:1.2;letter-spacing:-.015em;margin:0 0 12px;text-wr
 p{margin:0 0 14px;max-width:60ch}
 .btn{display:inline-block;margin-top:12px;background:#1b6fb5;color:#fff;text-decoration:none;font-weight:600;padding:15px 26px;border-radius:14px}
 .btn:hover{background:#155c98}
-a:focus-visible{outline:3px solid #0f172a;outline-offset:3px}
+a{outline:none}a:focus-visible{background:#dbeafe}.btn:focus-visible{background:#0f172a}
 .note{color:#526075;font-size:15px;margin-top:12px}
 .chat{background:#b8d3a6;border-radius:24px;padding:28px 24px}
 .msg{max-width:380px;margin:0 auto}
@@ -20,10 +20,15 @@ a:focus-visible{outline:3px solid #0f172a;outline-offset:3px}
 .q{margin:10px 12px 4px;padding:6px 12px;border-left:3px solid #2481cc;background:#edf4fb;border-radius:6px;font-size:15px;line-height:1.4}.q b{color:#1f6fb8}
 .as{text-align:right;padding:0 14px 8px;font-size:13px;color:#526075}
 .k{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin-top:4px}
-.k span{background:#547a49;color:#fff;border-radius:9px;text-align:center;padding:9px;font-size:15px;font-weight:500}.k span:first-child{grid-column:1/-1}
+.k span{background:#547a49;color:#fff;border-radius:9px;text-align:center;padding:9px;font-size:15px;font-weight:500;white-space:nowrap}.k span:first-child{grid-column:1/-1}
+.al{padding:12px 14px;font-size:16px;line-height:1.4}.al b{display:block}
+.msg .al:not(:first-child){margin-top:14px}
+.k2 span:first-child{grid-column:auto}
 .band{background:#f2f5f9}
 .two{display:grid;grid-template-columns:320px 1fr;gap:64px;align-items:center;padding-top:64px;padding-bottom:64px}
 .two img{width:100%;height:auto;border-radius:28px;display:block;box-shadow:0 12px 40px rgba(15,23,42,.14)}
 .two section+section{margin-top:32px}
-.end{padding-top:64px;padding-bottom:64px}
-@media(max-width:800px){.hero{grid-template-columns:1fr;gap:36px;padding-top:16px;padding-bottom:48px}.two{grid-template-columns:1fr;gap:40px;padding-top:48px;padding-bottom:48px}.two img{max-width:300px;margin:0 auto}.chat{padding:20px 14px}}
+.card{padding-top:72px;padding-bottom:72px}
+ul{margin:0;padding-left:20px;max-width:60ch}li{margin-bottom:8px}
+.end{padding-top:0;padding-bottom:64px}
+@media(max-width:800px){.hero{grid-template-columns:1fr;gap:36px;padding-top:16px;padding-bottom:48px}.two{grid-template-columns:1fr;gap:40px;padding-top:48px;padding-bottom:48px}.two img{max-width:300px;margin:0 auto}.chat{padding:20px 14px}.k span{padding:9px 4px;font-size:14px}}
