@@ -31,6 +31,7 @@ th, td { border-bottom: 1px solid #ddd; padding: 8px 12px 8px 0; text-align: lef
 <li>Your birth date, to check that you're old enough and to limit who can contact people under 18. If you're under 13, we don't keep the date and delete the sign-up right away.</li>
 <li>Username, name (optional), city, favourite artists and the artists you follow.</li>
 <li>Your privacy and notification settings.</li>
+<li>If you allow GigMate's notifications, for messages or for reminders: a push token, which is an identifier of the app on your phone, and the app's language.</li>
 </ul>
 <p><strong>What you do in the app</strong></p>
 <ul>
@@ -49,10 +50,12 @@ th, td { border-bottom: 1px solid #ddd; padding: 8px 12px 8px 0; text-align: lef
 <li><strong>Your profile and past shows</strong> (username, name, city, favourite artists, who you follow and who follows you, archive) can be seen by anyone signed in, except people you've blocked or who blocked you.</li>
 <li><strong>Your birth date</strong> is visible only to you. We don't show your age to anyone.</li>
 <li><strong>Your notes</strong> are only for you.</li>
-<li><strong>Your upcoming concerts</strong> are visible to people you follow who also follow you. In Settings → Privacy you can change this to everyone or only you. Everyone isn't available to people under 18. You're always included in the total number of people going.</li>
+<li><strong>Your upcoming concerts</strong> are visible to people you follow who also follow you. In Settings → Privacy you can change this to everyone or only you. Everyone isn't available to people under 18.</li>
+<li><strong>Looking for company.</strong> Your setting above applies to it too. If you're 18 or over and don't show your plans to everyone, the app also asks you, each time you turn it on, whether everyone signed in may see that you're looking at that concert (except people you've blocked or who blocked you). This covers that one concert while it's ahead and not cancelled (up to a day longer, because we don't know the venue's time zone), and ends when you turn off Looking for company or Going.</li>
+<li><strong>Counts.</strong> You're always included in the total numbers of people going and looking for company.</li>
 <li><strong>Concerts you're interested in</strong> are visible only to you.</li>
 <li><strong>Groups.</strong> Anyone signed in can see who is in a group and its latest three messages before joining. This applies even if your upcoming concerts are set to only you.</li>
-<li><strong>Who can write to you.</strong> People you follow who also follow you. If you're 18 or over and show your upcoming concerts to everyone, other people aged 18 or over can write to you too.</li>
+<li><strong>Who can write to you.</strong> People you follow who also follow you. If you're 18 or over and show everyone either your upcoming concerts or that you're looking for company at a concert still ahead, other people aged 18 or over can write to you too. A chat started that way stays open after the concert.</li>
 <li><strong>Chats.</strong> Direct messages can be read by the people in the chat. Messages aren't end-to-end encrypted: we can technically access them, and do so only to handle a report, keep the service secure or meet a legal duty.</li>
 <li><strong>Blocks and reports.</strong> We don't tell people that you blocked or reported them.</li>
 </ul>
@@ -88,15 +91,16 @@ th, td { border-bottom: 1px solid #ddd; padding: 8px 12px 8px 0; text-align: lef
 </tbody>
 </table>
 <p>We don't sell your data or use it for advertising. We make no automated decisions with legal or similar effects.</p>
-<p>Reminders, such as the day before a concert, are scheduled on your phone. You can turn them off in Settings → Notifications.</p>
+<p>Reminders, such as the day before a concert, are scheduled on your phone. Notifications about new messages are sent from our server through Expo and Google: they say who wrote (or the group's name), never the message. You can turn either off in Settings → Notifications. The token is removed when you sign out (without a connection: the next time the app is opened with one) or delete your account.</p>
 <h2>Who else gets data</h2>
 <ul>
 <li><strong>Supabase</strong> hosts our database and sign-in, and sends password reset emails. The database is in Frankfurt, Germany (EU). We run GigMate from outside the EU and open the database from there when we handle a report or fix a problem.</li>
 <li><strong>Google</strong> handles sign-in if you choose "Continue with Google". If you tap directions, Google Maps opens with the venue and city.</li>
+<li><strong>Expo</strong> (USA) and <strong>Google</strong> (Firebase Cloud Messaging) deliver notifications about messages. Expo gets your push token; with each notification, the sender's name or the group's name and an identifier of the chat, which Google passes to your phone. To get the token, Expo also receives the app's identifier and the device's push address.</li>
 <li><strong>Deezer</strong> gives artist suggestions. As you type an artist's name, the text goes from your phone to Deezer, which also sees your IP address. We don't send your name or account.</li>
 <li><strong>Authorities</strong>, when the law requires it.</li>
 </ul>
-<p>Google and Deezer handle this data under their own privacy policies.</p>
+<p>Google, Expo and Deezer handle this data under their own privacy policies.</p>
 <h2>How long we keep it</h2>
 <p>We keep your data while you have an account. You can delete single shows, photos, plans and follows at any time.</p>
 <p>When you delete your account, we delete your profile, email address, birth date, archive, photos, plans, follows, blocks and group memberships from the live database right away. Some things stay without your name or account:</p>
